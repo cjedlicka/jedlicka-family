@@ -12,7 +12,10 @@
   // Only serve on the real domain; no extra public *.workers.dev / preview URLs.
   "workers_dev": false,
   "preview_urls": false,
+  // jedlicka.net is canonical. www stays attached (keeps its DNS record + cert);
+  // a Cloudflare Redirect Rule 301s www -> jedlicka.net before it reaches the Worker.
   "routes": [
+    { "pattern": "jedlicka.net", "custom_domain": true },
     { "pattern": "www.jedlicka.net", "custom_domain": true }
   ]
 }
