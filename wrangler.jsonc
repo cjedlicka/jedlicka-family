@@ -1,0 +1,18 @@
+// Cloudflare Worker serving the static site in ./public (no server-side code).
+// Deployed automatically by Cloudflare Workers Builds on every push to main.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jedlicka-net",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  // Only serve on the real domain; no extra public *.workers.dev / preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "www.jedlicka.net", "custom_domain": true }
+  ]
+}
