@@ -1,0 +1,21 @@
+#east-islip{background:#efe5d4;scroll-margin-top:78px;color:var(--ink);padding:clamp(48px,7vw,114px) max(6vw,(100vw - 1300px)/2)}
+#east-islip h2,#east-islip h3{font:700 clamp(38px,5.6vw,86px)/1.01 Georgia;letter-spacing:-.05em;margin:16px 0 24px;text-wrap:balance}
+#east-islip h3{font-size:clamp(32px,3.8vw,56px)}
+#east-islip p{font-size:clamp(16px,1.35vw,21px);line-height:1.62;max-width:780px}
+#east-islip .ei-heading p{font:clamp(20px,2vw,29px)/1.4 Georgia}
+.ei-row{display:grid;grid-template-columns:1.3fr 1fr;gap:5vw;align-items:center;margin-top:55px}
+#east-islip figure{margin:0;min-width:0}#east-islip figure a{display:block;position:relative;cursor:zoom-in}
+#east-islip img{display:block;width:100%;box-shadow:0 12px 30px #4f321622}
+#east-islip figure b{position:absolute;right:10px;bottom:10px;color:white;background:#211b16cf;border-radius:50%;width:36px;text-align:center;font:23px/36px system-ui}
+#east-islip figcaption{font:italic 15px/1.45 Georgia;margin-top:13px;color:#625445}
+.ei-papers{border-top:1px solid var(--line);padding-top:50px;grid-template-columns:1fr .85fr}
+.ei-papers>div figure{max-width:430px}.ei-papers>figure{max-width:480px;justify-self:center}
+.ei-links{display:flex;gap:16px;flex-wrap:wrap}.ei-links a,#east-islip details a{text-decoration:underline;text-underline-offset:4px;color:var(--rust);font-weight:650;font-size:15px}
+.ei-bridge{margin-top:60px;background:#fff9ee;padding:clamp(22px,4vw,70px);border-left:4px solid var(--rust)}
+.ei-bridge details{border-block:1px solid var(--line);margin:26px 0;padding:16px 0;overflow-wrap:anywhere}
+.ei-bridge summary{cursor:pointer;font-weight:700;color:var(--rust)}.ei-bridge li{margin:12px 0}
+.ei-go,.ei-next{display:inline-block;padding:14px 20px;background:var(--ink);color:var(--paper);font-weight:700;border-radius:32px;font-size:15px}
+.closing .ei-next{background:var(--paper);color:var(--ink);margin-top:20px}
+.nav .mobile-present{display:none!important}
+@media(max-width:1000px){.ei-row{grid-template-columns:1fr;gap:28px;margin-top:35px}#east-islip figure{max-width:640px;justify-self:center}.ei-papers>div figure{max-width:400px}.ei-papers>figure{width:min(440px,100%)}}
+@media(min-width:901px) and (max-width:1290px){.topbar .nav{gap:1vw}.topbar .nav a,.topbar .nav button{font-size:10px;letter-spacing:.04em}.topbar{padding-inline:2vw}}
