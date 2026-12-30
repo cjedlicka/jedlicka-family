@@ -1,6 +1,16 @@
-# eduard.jedlicka.net
+# jedlicka-family
 
-Static site: *Eduard Jedlička — The Sound of Czech New York*.
+The Jedlička family history site, served at **eduard.jedlicka.net**. It starts with
+*Eduard Jedlička — The Sound of Czech New York*; later chapters (for example his sons
+Charles, Edward and Rudolph) are added here as folders. Research and content: Filip Šír.
+
+`jedlicka.net` and `www.jedlicka.net` are attached here for now and redirect to
+eduard.jedlicka.net. When the main domain gets its own content, they move to a separate project.
+
+## Contributing
+
+`main` is protected: changes go in through a pull request, which Chris reviews. Merging it
+publishes the site. Edit or upload files on GitHub (or push a branch), then open a pull request.
 
 ## Layout
 
@@ -13,8 +23,10 @@ Static site: *Eduard Jedlička — The Sound of Czech New York*.
 
 ## Publishing
 
-Push to `main` and Cloudflare Workers Builds deploys it automatically (about 1 minute).
-Build status: Cloudflare dashboard → Workers & Pages → `jedlicka-net` → Deployments.
+Every change that lands on `main` (a merged pull request, or a push by Chris) is deployed
+automatically by Cloudflare Workers Builds (about 1 minute).
+Build status: the check on each commit in GitHub, or Cloudflare dashboard → Workers & Pages → `jedlicka-net` → Deployments.
+(The Cloudflare Worker keeps its original name, `jedlicka-net`, from before the repo was renamed.)
 
 ## Preview locally
 
