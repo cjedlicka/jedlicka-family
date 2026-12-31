@@ -1,0 +1,22 @@
+# Checks the site for each pull request, so a problem shows up before merging.
+# Publishing is separate: Cloudflare does that after a merge into main.
+name: Build check
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Check that linked files and sections exist
+        run: python3 .github/scripts/check_site.py public
+      - name: Check that Cloudflare can package the site (publishes nothing)
+        run: npx --yes wrangler@4 deploy --dry-run
