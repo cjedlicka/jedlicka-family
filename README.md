@@ -47,3 +47,4 @@ npx wrangler dev        # http://localhost:8787
 - When changing CSS/JS, bump the file name / `?v=` query in `index.html` (e.g. `styles-v12.css?v=12`) so browsers fetch the new version.
 - The Content-Security-Policy only allows files from this site. If you add an external
   resource (e.g. Google Fonts, an embedded video), add its origin to the CSP in `public/_headers`.
+- Files in `archive/` are published along with the site, at `eduard.jedlicka.net/archive/`.
